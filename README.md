@@ -1,1 +1,18 @@
 # CS-300-DSA-Analysis-and-Design-Project1-2
+
+
+# What was the problem you were solving in the projects for this course?
+In these projects, I was solving the problem of creating an advising assistance program that helps students view and organize their computer science courses, including their prerequisites, in an efficient and user-friendly way. The goal was to design and implement a system that could load data from a file, display all available courses in alphanumeric order, and show details for individual courses when requested. To achieve this, I analyzed and compared different data structures—vectors, hash tables, and binary search trees to determine which was best suited for organizing and retrieving course information efficiently.
+
+# How did you approach the problem? Consider why data structures are important to understand.
+I approached the problem by first reviewing how each data structure stores and accesses data, then comparing their performance for the program’s needs. I experimented with a vector for sequential storage, a hash table for constant time lookups, and a binary search tree for maintaining sorted order. Understanding data structures was critical because the efficiency and behavior of the program depend on how data is organized and retrieved. Using a binary search tree allowed me to print the course list automatically in sorted order without extra sorting steps, which made the system both fast and clean in design.
+
+# How did you overcome any roadblocks you encountered while going through the activities or project?
+One major roadblock I faced was ensuring the program correctly parsed and loaded data from the input CSV file. At first, the program struggled to handle lines with varying numbers of prerequisites, so I implemented logic to split each line by commas and dynamically push prerequisites into a vector. I also had to debug file handling errors, such as when the program couldn’t locate or open a file. Using small test files and adding console outputs helped me isolate and fix those issues. Another challenge was designing the binary search tree’s insertion and traversal functions so that data remained correctly sorted and accessible.
+
+# How has your work on this project expanded your approach to designing software and developing programs?
+This project expanded my approach to software design by teaching me to think more about efficiency and data organization from the start rather than focusing only on getting the program to “work”. I learned how to break down a larger problem like managing a full course catalog, into smaller components such as file parsing, data storage, and user interaction. Designing the program using a structured class also helped me better understand object-oriented design principles like encapsulation, modularity, and reusability. I now plan my programs with both performance and long-term scalability in mind.
+
+# How has your work on this project evolved the way you write programs that are maintainable, readable, and adaptable?
+Working on this project helped me develop habits that make my code more maintainable and adaptable. I started writing more organized functions, using clear variable names, and adding comments to explain my logic. For example, I separated file loading, printing, and searching into their own functions, making the program easier to debug and modify later. I also learned the importance of designing flexible data structures, like using vectors to handle an unknown number of prerequisites. These practices make my programs cleaner, more readable, and easier for others, as  well as my future self to understand and expand on.
+
